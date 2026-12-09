@@ -1,6 +1,6 @@
 # Changelog
 
-Todos los cambios notables en este proyecto serán documentados en este archivo.
+Todos los cambios notables, avances de ingeniería inversa y pruebas de compilación de este port serán documentados en este archivo.
 
 ---
 
