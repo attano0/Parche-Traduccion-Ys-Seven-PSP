@@ -11,6 +11,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/VERSI%C3%93N-v0.1%20WIP-b91c1c?style=for-the-badge" alt="Versión">
   <img src="https://img.shields.io/badge/CONSOLA-PSP-1e293b?style=for-the-badge" alt="Consola">
+  <img src="https://img.shields.io/badge/EMULADOR-PPSSPP-1e293b?style=for-the-badge" alt="Emulador">
   <img src="https://img.shields.io/badge/INTERFAZ-EN%20PROGRESO-eab308?style=for-the-badge" alt="Interfaz">
   <img src="https://img.shields.io/badge/DI%C3%81LOGOS-EN%20PROGRESO-0284c7?style=for-the-badge" alt="Diálogos">
 </p>
