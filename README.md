@@ -27,7 +27,7 @@
 ## Aviso
 Este repositorio no incluye archivos originales del juego ni imágenes ISO. Se requiere contar con una copia del juego para aplicar el parche.
 
-##Capturas
+## Capturas
 
 | | |
 | :---: | :---: |
