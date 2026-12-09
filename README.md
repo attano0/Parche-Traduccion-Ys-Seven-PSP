@@ -45,3 +45,8 @@ El parche adapta los recursos de la traducción al español de PC (`*.dbin` y `*
 - **Scripts y diálogos:** descompilación y recompilación completa por AST (con Septluxian-Scope) manteniendo *round-trip* byte-idéntico y conservando el *markup* inicial de PSP sin arrastrar códigos de color de PC.
 - **Fuente y codificación:** uso de códec propio (`ys7sjis`) y texturas `ascii2l.itp` / `ascii.itp` (convertidas vía Cradle), dibujando glifos acentuados en celdas libres/puntuación sin usar y sincronizando tanto archivos sueltos como `pack\global\first.dat`.
 - **Tablas, UI e ISO:** porteo de tablas (`*.tbl` / `*.csv`) y texturas de interfaz (`m_main.itp`, `system01.itp`), reempaquetando `first.dat` y generando la ISO actualizando `data.lst`, entradas ISO9660 y PVD, con pruebas en PPSSPP v1.20.4 y consola física.
+
+## Licencia
+
+Las herramientas y scripts originales de este repositorio se distribuyen bajo la licencia [MIT](LICENSE).  
+Este proyecto no incluye ni distribuye archivos, textos o recursos protegidos por derechos de autor del juego original (*Ys Seven*) ni de terceros.
