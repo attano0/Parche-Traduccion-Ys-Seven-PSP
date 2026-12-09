@@ -26,8 +26,7 @@
 * **Tildes y caracteres especiales:** pendiente de ajuste en la fuente y codificación para que se vean en consola.
   
 > [!NOTE]
->## Aviso
->Este repositorio no incluye archivos originales del juego ni imágenes ISO. Se requiere contar con una copia del juego para aplicar el parche.
+> **Aviso:** Este repositorio no incluye archivos originales del juego ni imágenes ISO. Se requiere contar con una copia del juego para aplicar el parche.
 
 ## Capturas
 
