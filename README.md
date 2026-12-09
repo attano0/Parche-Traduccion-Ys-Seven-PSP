@@ -38,7 +38,11 @@
 ## Aplicar Parche
 Todavía no está terminado, así que por ahora no hay un parche final listo para aplicar.
 
-## Detalles técnicos del porteo
-- **Scripts y diálogos:** descompilación y recompilación completa por AST (con Septluxian-Scope) manteniendo *round-trip* byte-idéntico y conservando el *markup* inicial de PSP sin arrastrar códigos de color de PC.
-- **Fuente y codificación:** uso de códec propio (`ys7sjis`) y texturas `ascii2l.itp` / `ascii.itp` (convertidas vía Cradle), dibujando glifos acentuados en celdas libres/puntuación sin usar y sincronizando tanto archivos sueltos como `pack\global\first.dat`.
-- **Tablas, UI e ISO:** porteo de tablas (`*.tbl` / `*.csv`) y texturas de interfaz (`m_main.itp`, `system01.itp`), reempaquetando `first.dat` y generando la ISO actualizando `data.lst`, entradas ISO9660 y PVD, con pruebas en PPSSPP v1.20.4 y consola física.
+## ¿Cómo funciona el porteo?
+
+El parche adapta los recursos de la traducción al español de PC (`*.dbin` y `*.itp`) a la estructura interna de la versión de **PSP**:
+
+1. **Scripts y diálogos (`.bin` / `.7l`):** Se descompilan y recompilan por AST con **Septluxian-Scope** manteniendo *round-trip* byte-idéntico (omitiendo `mp_1247`), portando todos los opcodes de texto y conservando el formato/color original de PSP sin arrastrar códigos de PC[cite: 6].
+2. **Codificación y glifos:** Se utiliza el códec personalizado `ys7sjis` junto con las texturas `ascii2l.itp` (diálogos, 512×128) y `ascii.itp` (menús/UI, 128×128) convertidas mediante **Cradle**, mapeando los caracteres acentuados (`á, é, í, ó, ú, ü, ñ, ¿, ¡`) en posiciones libres o de puntuación sin usar para que se rendericen correctamente en consola[cite: 6].
+3. **Tablas e interfaz:** Se traducen las tablas del juego (`item.tbl`, `skill.tbl`, `equip.tbl`, `*.csv`, etc.) y se reescalan/adaptan las texturas de menú (`m_main.itp`, `system01.itp`), reempaquetando todo dentro de `pack\global\first.dat` respetando su cabecera y tabla de directorios[cite: 6].
+4. **Reconstrucción de la ISO:** `build_iso.py` reinyecta los archivos modificados conservando los originales intactos, actualiza `data.lst`, los registros ISO9660 y el tamaño del PVD, y genera una imagen lista para probar en **PPSSPP** y en consola real[cite: 6].
