@@ -5,7 +5,7 @@
 <h1 align="center">Ys Seven — Traducción al español</h1>
 
 <p align="center">
-  Traducción no oficial al español para PSP basada en el port de PC, hecha por attano0.
+  Traducción no oficial al español para PSP basada en el port de PC.
 </p>
 
 <p align="center">
