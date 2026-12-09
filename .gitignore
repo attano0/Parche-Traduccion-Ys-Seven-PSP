@@ -1,1 +1,42 @@
+# 1. Salidas de compilación y pruebas experimentales
+out/
+!out/.gitkeep
 
+# 2. ISOs originales, dumps base y archivos binarios pesados
+*.iso
+*.cso
+*.bin
+*.img
+*.7z
+*.zip
+*.rar
+Downloads/
+
+# 3. Archivos temporales, respaldos y logs de ejecución
+temp/
+tmp/
+*.bak
+*.tmp
+*.log
+
+# 4. Emulador PPSSPP y partidas guardadas
+ppsspp/
+PPSSPP/
+*.sav
+*.ppst
+
+# 5. Entorno de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 6. Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
