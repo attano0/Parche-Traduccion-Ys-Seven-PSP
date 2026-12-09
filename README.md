@@ -30,7 +30,7 @@
 > **Aviso:** Este repositorio no incluye archivos originales del juego ni imágenes ISO. Se requiere contar con una copia del juego para aplicar el parche.
 
 ## IMPORTANTE
-La traducción al español de PC utilizada como base para este proyecto fue realizada por [Blibloteca de traducciones](https://bibliotecadetraducciones.com/juego/pc/ys-seven/)
+La traducción al español de PC utilizada como base para este proyecto fue realizada por [Biblioteca de traducciones](https://bibliotecadetraducciones.com/juego/pc/ys-seven/)
 ## Capturas
 
 | | |
