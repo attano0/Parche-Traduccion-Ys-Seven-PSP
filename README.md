@@ -22,7 +22,7 @@
 
 ## Estado del proyecto
 * **Interfaces y menús:** mayormente traducidos, con algunos detalles menores pendientes.
-* **Diálogos:** en proceso de traducción.
+* **Diálogos:** en proceso de traducción (Solamente primera escena traducida).
 * **Tildes y caracteres especiales:** pendiente de ajuste en la fuente y codificación para que se vean en consola.
   
 > [!NOTE]
