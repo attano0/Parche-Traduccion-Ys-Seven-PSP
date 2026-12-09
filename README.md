@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/ys-seven.jpg width="800" alt="Portada de Ys Seven">
+  <img src="./assets/ys-seven.jpg" width="800" alt="Portada de Ys Seven">
 </p>
 
 ## Estado del proyecto
