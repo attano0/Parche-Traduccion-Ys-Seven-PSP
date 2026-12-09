@@ -1,11 +1,28 @@
-# Ys Seven (PSP) - Port de traducción al español
+<p align="center">
+  <img src="./assets/pluggggstar.jpeg" width="120" alt="Logo del parche">
+</p>
 
-Port de traducción al español para la versión de **Ys Seven** en **PSP**.
+<h1 align="center">Ys Seven — Traducción al español</h1>
+
+<p align="center">
+  Traducción no oficial al español para PSP basada en el port de PC, hecha por attano0.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/VERSI%C3%93N-v0.1%20WIP-b91c1c?style=for-the-badge" alt="Versión">
+  <img src="https://img.shields.io/badge/CONSOLA-PSP-1e293b?style=for-the-badge" alt="Consola">
+  <img src="https://img.shields.io/badge/INTERFAZ-CASI%20LISTA-eab308?style=for-the-badge" alt="Interfaz">
+  <img src="https://img.shields.io/badge/DI%C3%81LOGOS-EN%20PROGRESO-0284c7?style=for-the-badge" alt="Diálogos">
+</p>
+
+<p align="center">
+  <img src="./assets/MainMenu.png" width="800" alt="Portada de Ys Seven">
+</p>
 
 ## Estado del proyecto
-- **Interfaces / menús:** mayormente traducidas, con algunos detalles pendientes por completar.
-- **Diálogos:** en progreso (solamente esta traducida la primer escena).
-- **Caracteres acentuados:** Ya funcionan los caracteres acentuados en el texto (`á, é, í, ó, ú, ñ, ¿, ¡`).
+* **Interfaces y menús:** mayormente traducidos, con algunos detalles menores pendientes.
+* **Diálogos:** en proceso de traducción.
+* **Tildes y caracteres especiales:** pendiente de ajuste en la fuente y codificación para que se vean en consola.
 
 ## Aviso
-Este repositorio no contiene archivos originales del juego ni imágenes ISO. Se requiere contar con una copia legal del juego para aplicar el parche.
+Este repositorio no incluye archivos originales del juego ni imágenes ISO. Se requiere contar con una copia del juego para aplicar el parche.
