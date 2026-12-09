@@ -6,6 +6,7 @@
 
 <p align="center">
   Traducción no oficial al español para PSP basada en el port de PC.
+  
 </p>
 
 <p align="center">
@@ -28,6 +29,8 @@
 > [!NOTE]
 > **Aviso:** Este repositorio no incluye archivos originales del juego ni imágenes ISO. Se requiere contar con una copia del juego para aplicar el parche.
 
+## IMPORTANTE
+La traducción al español de PC utilizada como base para este proyecto fue realizada por [Blibloteca de traducciones](https://bibliotecadetraducciones.com/catalogo/?q=ys+seven)
 ## Capturas
 
 | | |
