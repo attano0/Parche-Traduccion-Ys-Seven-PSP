@@ -26,3 +26,10 @@
 
 ## Aviso
 Este repositorio no incluye archivos originales del juego ni imágenes ISO. Se requiere contar con una copia del juego para aplicar el parche.
+
+##Capturas
+
+| | |
+| :---: | :---: |
+| <img src="./assets/PrimerTexto.png" width="420" alt="Captura de prueba 1"> 
+| Prueba en PSP — diálogos / gameplay |
