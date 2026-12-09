@@ -33,4 +33,4 @@ Este repositorio no incluye archivos originales del juego ni imágenes ISO. Se r
 | | |
 | :---: | :---: |
 | <img src="./assets/MainMenu.png" width="420" alt="Captura de prueba 1"> | <img src="./assets/Dialogo.png" width="420" alt="Captura de prueba 2"> |
-| Prueba en PPSSPP — menú | Prueba en PSP — diálogos |
+| Prueba en PPSSPP — menú | Prueba en PPSSPP — diálogos |
