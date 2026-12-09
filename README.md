@@ -38,7 +38,7 @@
 ## Aplicar Parche
 Todavía no está terminado, así que por ahora no hay un parche final listo para aplicar.
 
-## 🧠 Detalles técnicos del porteo
+## Detalles técnicos del porteo
 - **Scripts y diálogos:** descompilación y recompilación completa por AST (con Septluxian-Scope) manteniendo *round-trip* byte-idéntico y conservando el *markup* inicial de PSP sin arrastrar códigos de color de PC.
 - **Fuente y codificación:** uso de códec propio (`ys7sjis`) y texturas `ascii2l.itp` / `ascii.itp` (convertidas vía Cradle), dibujando glifos acentuados en celdas libres/puntuación sin usar y sincronizando tanto archivos sueltos como `pack\global\first.dat`.
 - **Tablas, UI e ISO:** porteo de tablas (`*.tbl` / `*.csv`) y texturas de interfaz (`m_main.itp`, `system01.itp`), reempaquetando `first.dat` y generando la ISO actualizando `data.lst`, entradas ISO9660 y PVD, con pruebas en PPSSPP v1.20.4 y consola física.
