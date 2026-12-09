@@ -21,9 +21,9 @@
 </p>
 
 ## Estado del proyecto
-* **Interfaces y menús:** mayormente traducidos, con algunos detalles menores pendientes.
+* **Interfaces y menús:** menú traducido, pendiente parte de la interfaz y menú in-game.
 * **Diálogos:** en proceso de traducción (Solamente primera escena traducida).
-* **Tildes y caracteres especiales:** pendiente de ajuste en la fuente y codificación para que se vean en consola.
+* **Tildes y caracteres especiales:** corregidos con la fuente/codificación para que se vean en consola.
   
 > [!NOTE]
 > **Aviso:** Este repositorio no incluye archivos originales del juego ni imágenes ISO. Se requiere contar con una copia del juego para aplicar el parche.
