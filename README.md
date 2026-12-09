@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/MainMenu.png" width="800" alt="Portada de Ys Seven">
+  <img src="./assets/ys-seven.jpg width="800" alt="Portada de Ys Seven">
 </p>
 
 ## Estado del proyecto
@@ -31,5 +31,5 @@ Este repositorio no incluye archivos originales del juego ni imágenes ISO. Se r
 
 | | |
 | :---: | :---: |
-| <img src="./assets/PrimerTexto.png" width="420" alt="Captura de prueba 1"> 
-| Prueba en PSP — diálogos / gameplay |
+| <img src="./assets/MainMenu.png" width="420" alt="Captura de prueba 1"> | <img src="./assets/Dialogo.png" width="420" alt="Captura de prueba 2"> |
+| Prueba en PPSSPP — menú | Prueba en PSP — diálogos |
