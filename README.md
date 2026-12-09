@@ -24,9 +24,10 @@
 * **Interfaces y menús:** mayormente traducidos, con algunos detalles menores pendientes.
 * **Diálogos:** en proceso de traducción.
 * **Tildes y caracteres especiales:** pendiente de ajuste en la fuente y codificación para que se vean en consola.
-
-## Aviso
-Este repositorio no incluye archivos originales del juego ni imágenes ISO. Se requiere contar con una copia del juego para aplicar el parche.
+  
+> [!NOTE]
+>## Aviso
+>Este repositorio no incluye archivos originales del juego ni imágenes ISO. Se requiere contar con una copia del juego para aplicar el parche.
 
 ## Capturas
 
@@ -34,3 +35,6 @@ Este repositorio no incluye archivos originales del juego ni imágenes ISO. Se r
 | :---: | :---: |
 | <img src="./assets/MainMenu.png" width="420" alt="Captura de prueba 1"> | <img src="./assets/Dialogo.png" width="420" alt="Captura de prueba 2"> |
 | Prueba en PPSSPP — menú | Prueba en PPSSPP — diálogos |
+
+## Aplicar Parche
+Todavía no está terminado, así que por ahora no hay un parche final listo para aplicar.
